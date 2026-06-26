@@ -1,0 +1,6 @@
+{
+  "name": "Sew & Post Platform",
+  "description": "A scalable fashion competition platform supporting multiple brands, shops, and user voting.",
+  "requestFramePermissions": [],
+  "majorCapabilities": ["MAJOR_CAPABILITY_SERVER_SIDE_GEMINI_API"]
+}
